@@ -1,0 +1,81 @@
+.pagina-contacto {background-color: #FFF99B;
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;}
+
+.tarjeta-contacto { background-color: #FFFDF0;
+    border: 2px solid #B92F30;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 650px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);}
+
+.contacto-logo {display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;}
+
+.contacto-logo p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #49382D;}
+
+.tarjeta-contacto h1 { color: #087F78;
+    font-size: 42px;
+    margin-top: 35px;}
+
+.contacto-descripcion { color: #49382D;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 30px;}
+
+.contacto-redes { display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;}
+
+.contacto-redes a {background-color: #F5E2D4;
+    border: 1px solid #D9B8A0;
+    border-radius: 12px;
+    width: 115px;
+    height: 115px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: 0.3s;}
+
+.contacto-redes img { width: 38px;
+    height: 38px;
+    object-fit: contain;}
+
+.contacto-redes a:hover {
+    transform: translateY(-7px);
+    background-color: #E8C9B5;}
+
+.volver-receta { display: inline-block;
+    background-color: #087F78;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 17px;
+    margin-top: 15px;
+    transition: 0.3s;}
+
+.volver-receta:hover {background-color: #065E59;}
+
+.contacto-frase {color: #80634A;
+    font-size: 14px;
+    margin-top: 30px;}

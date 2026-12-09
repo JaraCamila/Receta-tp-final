@@ -1,0 +1,193 @@
+html{scroll-behavior: smooth;}
+body {font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    background-color: #FCFC9F ;
+    color: #2f2f2f;
+    font-size:25px;
+    margin-left: 25px;
+    margin-right: 25px;}
+header{display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color:#9E2A2B;
+    color: white;
+    font-size: 35px;
+    text-decoration: underline;}
+
+.logoo {height:110px;
+    width:110px;
+  border-radius: 50%}
+
+.redes {height: 110px;
+    width: 110px;}
+
+.menu{display: flex;
+    flex-direction:row;
+    justify-content:space-around;
+    align-content: center;
+    font-size: 20px;
+      color: white;}
+
+.historia {display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 50px;
+    box-sizing: border-box;
+    gap: 40px;}
+
+.historia-texto {flex: 1;
+    min-width: 300px;
+    text-align: left;
+    line-height: 1.4;}
+.mapa {display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    width:auto;
+    max-width: 100%;
+    min-height: 260px;
+    border: 0;
+    border-radius: 8px;}
+
+p, li {color: #3A2312;}
+
+b {color: #9E2A2B;}
+
+a {color: #546A2F;}
+
+.ingredientes { display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E8A838;
+    margin: 30px 0;
+    padding: 25px 40px;
+    border-radius: 20px;
+    gap: 30px;}
+
+.ingredientes-texto { width: 48%;
+    text-align: left;
+    line-height: 1.4;
+    font-size: 29px;}
+
+.ph2 {width: 48%;
+    max-height: 500px;
+    object-fit: cover;}
+
+.pasos { display: flex;
+    flex-direction: row;
+    background-color: white;
+    align-items: stretch;
+    width: 100%;
+    margin: 30px 0;}
+
+.ñoqui {width: 52%;
+    object-fit: cover;}
+
+.pasos-texto {  width: 48%;
+    padding: 40px 60px;
+    text-align: left;
+    line-height: 1.3;
+    box-sizing: border-box;}
+
+.pasos-texto h3 {color: #087f78;
+    text-decoration: underline;
+    font-size: 40px;
+    text-decoration: none;
+    margin-bottom: 30px;}
+.pasos-texto p {margin: 25px 0;}
+.pasos-texto li {margin-bottom: 12px;}
+
+.video, .ph1{text-align: center;
+    background-color: #087f78;
+    width: 50%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-sizing: border-box;}
+.video iframe {max-width: 100%;}
+
+.extras { display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35px;
+    background-color: #A6AC38;
+    padding: 40px 50px;
+    margin: 30px 0;}
+
+h4 {max-width: 350px;
+    color: #3A2312;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 35px;
+    text-align: center;}
+
+.tips { width: 48%;
+    background-color: #E8A838;
+    padding: 35px;
+    box-sizing: border-box;
+    color: white;}
+.recetas {width: 48%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    align-content: center;}
+  .recetas h2 { grid-column: 1 /2;
+    text-align: center;
+    color: #3A2312;
+    font-size: 30px;
+    margin: 0;}
+
+.recetas img {  width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.5s ease-in-out;}
+.recetas img:hover {filter: opacity(0.5);
+    transform: scale(0.9);}
+
+ footer { background-color:#9E2A2B;
+           width: 100%;
+           padding: 25px 5%;
+           box-sizing: border-box;
+           display: flex;
+           flex-direction: row;
+           justify-content: space-around;
+           align-items: center;
+           gap: 40px;}
+ footer a:hover {color: white;
+             transition: 0.3s;}
+
+.logo2 {height:110px;
+    width:110px;
+  border-radius: 50%}
+
+ .REDES {width: 45%;
+         display: flex;
+         flex-direction: row;
+         align-items: center;
+         justify-content: center;
+         gap: 30px;}
+ .REDES img { width: 100px;
+             height: 100px;
+             object-fit: contain;
+             display: flex;
+             justify-content: center;
+             gap: 20px;}
+
+.navegacion { width: 45%;
+             display: flex;
+             flex-direction: row;
+             align-items: center;
+             justify-content: space-around;
+             gap: 20px; }
+
+.navegacion a { color: black;
+               font-size: 20px;
+               background-color:#E8A838;}
